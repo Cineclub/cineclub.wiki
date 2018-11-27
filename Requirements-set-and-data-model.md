@@ -14,6 +14,12 @@ A group of friends (_users_), which can comprise as few as two persons, register
 * movie
 * actor
 
+### User
+
+* name
+* e-mail
+* birthday
+
 ### Round
 
 * created_at - represents the beginning of the round
