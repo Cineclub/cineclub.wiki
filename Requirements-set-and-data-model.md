@@ -8,6 +8,7 @@ A group of friends (_users_), which can comprise as few as two persons, register
 
 * user
 * team
-* movie
 * rating
 * comment
+* movie
+* actor
