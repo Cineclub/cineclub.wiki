@@ -51,6 +51,7 @@ A round is finished when the next one begins.
 * A user begins the game
     * At this moment, the first round kicks off
 * A user adds a movie to an ongoing round
+* A user rates a movie of a round in which he participated
 
 ## Secondary use cases
 
