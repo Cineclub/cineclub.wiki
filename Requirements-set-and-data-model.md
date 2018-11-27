@@ -45,6 +45,7 @@ A round is finished when the next one begins.
 
 ## Main use cases
 
+* A user registers a new account
 * A user logs in with its credentials
 * A user creates a team, filling the new team's details
 * A user invites other users to his team, using the invitee's e-mail address
