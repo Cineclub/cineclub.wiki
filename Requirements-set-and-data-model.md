@@ -40,3 +40,21 @@ A round is finished when the next one begins.
 * a `User` `has_many :teams, through :membership`
 * a `Team` `has_many :teams, through :membership`
 * a `Membership` `belongs_to :user` and `belongs_to :team`
+
+# Use cases
+
+## Main use cases
+
+* A user logs in with its credentials
+* A user creates a team, filling the new team's details
+* A user invites other users to his team, using the invitee's e-mail address
+* A user begins the game
+    * At this moment, the first round kicks off
+* A user adds a movie to an ongoing round
+
+## Secondary use cases
+
+* A user forgets and recovers the password
+* A user changes the details of a team he belongs to
+* A user changes its personal details (e-mail address, birthday...)
+* A user deletes a team
