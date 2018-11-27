@@ -7,6 +7,7 @@ A group of friends (_users_), which can comprise as few as two persons, register
 ## List of entity sets on the application
 
 * user
+* team
 * movie
 * rating
 * comment
