@@ -13,3 +13,24 @@ A group of friends (_users_), which can comprise as few as two persons, register
 * comment
 * movie
 * actor
+
+### Round
+
+* created_at - represents the beginning of the round
+* movie_id
+* membership_id (user and team)
+
+A round has a duration of `created_at(r id=2)`-`created_at(r id=1)`.
+
+A round is finished when the next one begins.
+
+### Team
+
+* name
+* round duration
+
+### Users and Teams
+
+* a `User` `has_many :teams, through :membership`
+* a `Team` `has_many :teams, through :membership`
+* a `Membership` `belongs_to :user` and `belongs_to :team`
