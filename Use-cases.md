@@ -1,5 +1,3 @@
-# Use cases
-
 ## Main use cases
 
 * A user registers a new account
