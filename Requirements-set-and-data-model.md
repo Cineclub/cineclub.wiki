@@ -18,6 +18,8 @@ A round has a duration of `created_at(r id=2)`-`created_at(r id=1)` and finishes
 
 ## Sample schema
 
+> **Bold** attributes are required.
+
 ### Country
 
 * **name**
