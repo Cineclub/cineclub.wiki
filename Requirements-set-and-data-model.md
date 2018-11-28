@@ -41,22 +41,33 @@ A round is finished when the next one begins.
 * a `Team` `has_many :teams, through :membership`
 * a `Membership` `belongs_to :user` and `belongs_to :team`
 
-# Use cases
+## Sample schema
 
-## Main use cases
+### Country
 
-* A user registers a new account
-* A user logs in with its credentials
-* A user creates a team, filling the new team's details
-* A user invites other users to his team, using the invitee's e-mail address
-* A user begins the game
-    * At this moment, the first round kicks off
-* A user adds a movie to an ongoing round
-* A user rates a movie of a round in which he participated
+* `name` *
+* `code` *
 
-## Secondary use cases
+### User
 
-* A user forgets and recovers the password
-* A user changes the details of a team he belongs to
-* A user changes its personal details (e-mail address, birthday...)
-* A user deletes a team
+* `email` *
+* `first_name` *
+* `last_name`
+* `country_id`
+* `birthday`
+
+### Director
+
+* `name` *
+* `country_id`
+
+### Movie
+
+* `title` *
+* `year`
+* `country_id`
+* ::directors::
+
+### Team
+
+* `name` *
