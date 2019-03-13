@@ -41,9 +41,10 @@ A round has a duration of `created_at(r id=2)`-`created_at(r id=1)` and finishes
 ### Movie
 
 * **title**
-* year
-* country_id
-* ::directors::
+* **year**
+* **country_id**
+* **directors**
+
 
 ### Team
 
@@ -54,12 +55,25 @@ A round has a duration of `created_at(r id=2)`-`created_at(r id=1)` and finishes
 
 * **created_at** (represents the beginning of the round)
 * **movie_id**
-* **membership_id** (user and team)
+* **membership_id** (user and team) as: picker of the film
+
+### Viewings
+
+* **user_id** (the user who "registered" this viewing of the film in the context of a round)
+* **round_id** (the round for which this viewing is being registered)
+* rating
+
+### Comments
+
+* **viewing_id**
 
 ## Associations
 
 ### Users and Teams
 
 * a `User` `has_many :teams, through :membership`
-* a `Team` `has_many :teams, through :membership`
+* a `Team` `has_many :users, through :membership`
 * a `Membership` `belongs_to :user` and `belongs_to :team`
+* a `Round` `belongs_to :movie` and `belongs_to :membership` (as "picker of the movie")
+* a `Viewing` `belongs_to :user` and `belongs_to :round` and `has_many :comments`
+* a `Comment` `belongs_to :viewing`
