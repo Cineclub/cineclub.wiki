@@ -10,3 +10,5 @@ These are the screens/views that will exist in the application:
 * Round detail
     * Chosen movie
     * Viewing stats (which members of the team did already see the movie?)
+* About
+* Contact / Report
