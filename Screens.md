@@ -1,6 +1,8 @@
 These are the screens/views that will exist in the application:
 
 * Homepage
+* Dashboard
+    * Post-login page with general data about current rounds going on for user's team and some more useful info.
 * Sign up / Sign in / Recover password
 * Team detail
     * Members list
